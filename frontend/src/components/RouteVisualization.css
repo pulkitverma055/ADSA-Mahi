@@ -1,0 +1,88 @@
+.route-visualization {
+  margin-top: 40px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.route-visualization h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+.viz-legend {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.legend-color.start {
+  background: #28a745;
+}
+
+.legend-color.middle {
+  background: #667eea;
+}
+
+.legend-color.end {
+  background: #dc3545;
+}
+
+.legend-line {
+  width: 40px;
+  height: 4px;
+  background: #667eea;
+  border-radius: 2px;
+}
+
+.viz-container {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  overflow: auto;
+}
+
+.viz-container svg {
+  display: block;
+  margin: 0 auto;
+  background: white;
+  border-radius: 8px;
+}
+
+.route-node {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.route-node:hover {
+  transform: scale(1.2);
+}
+
+.route-link {
+  pointer-events: none;
+}
+
+.route-label {
+  pointer-events: none;
+  user-select: none;
+}

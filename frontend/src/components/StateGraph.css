@@ -1,0 +1,76 @@
+.state-graph {
+  padding: 20px;
+}
+
+.state-graph h2 {
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+.graph-info {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.graph-container {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  overflow: auto;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.graph-container svg {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+}
+
+.graph-node {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.graph-node:hover {
+  r: 12;
+  fill: #764ba2;
+}
+
+.graph-link {
+  transition: all 0.3s;
+}
+
+.graph-link:hover {
+  stroke: #667eea;
+  stroke-width: 3;
+  stroke-opacity: 1;
+}
+
+.graph-label {
+  pointer-events: none;
+  user-select: none;
+}
+
+.graph-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  color: white;
+}
+
+.stat-item {
+  font-size: 1.1rem;
+}
+
+.stat-item strong {
+  margin-right: 8px;
+}
